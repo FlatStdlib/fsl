@@ -7,6 +7,13 @@
 */
 #include <fsl.h>
 
+/* Stupid Compiler Specific Requirement, I forgot which compiler, i think arm or mips */
+int raise(int sig)
+{
+    // Your own signal handling implementation.
+    return 0;
+}
+
 extern i32 __ARGC__;
 extern string __ARGV__[50];
 

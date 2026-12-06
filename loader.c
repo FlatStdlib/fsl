@@ -115,7 +115,7 @@ void _start() {
         arr[i + 1] = NULL;
     }
     
-    _enable_sig_handler(NULL);
+    // _enable_sig_handler(NULL);
     int code = entry(__ARGC__, arr);
 
     if(on_exit)
